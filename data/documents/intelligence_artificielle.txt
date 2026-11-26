@@ -1,0 +1,3 @@
+L'intelligence artificielle (IA) regroupe l'ensemble des techniques qui permettent à des machines d'imiter certaines capacités humaines comme l'apprentissage, le raisonnement et la perception. L'apprentissage automatique est une branche de l'IA où les modèles apprennent à partir de données plutôt que d'être programmés explicitement.
+
+Les réseaux de neurones profonds ont permis des progrès importants en vision par ordinateur, en traitement du langage naturel et en reconnaissance vocale. Les modèles de langage de grande taille (LLM) sont entraînés sur de très grands corpus de texte et peuvent générer des réponses cohérentes, mais ils peuvent aussi produire des informations inexactes, d'où l'intérêt de la méthode RAG.
